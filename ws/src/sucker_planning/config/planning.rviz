@@ -1,0 +1,71 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Cell Size: 0.2
+      Plane Cell Count: 10
+      Alpha: 0.35
+      Reference Frame: map
+      Value: true
+    - Class: moveit_rviz_plugin/PlanningScene
+      Name: Occupancy map
+      Planning Scene Topic: /monitored_planning_scene
+      Robot Description: robot_description
+      Scene Geometry:
+        Scene Alpha: 0.2
+        Show Scene Geometry: true
+        Voxel Coloring: Z-Axis
+        Voxel Rendering: Occupied Voxels
+      Scene Robot:
+        Show Robot Visual: false
+        Show Robot Collision: false
+      Value: true
+    - Class: moveit_rviz_plugin/Trajectory
+      Name: Trajectory
+      Robot Description: robot_description
+      Trajectory Topic: /display_planned_path
+      Show Robot Visual: true
+      Loop Animation: true
+      State Display Time: 0.25 s
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Base, goal and path
+      Topic:
+        Value: /planning/markers
+        Durability Policy: Transient Local
+      Value: true
+    - Class: rviz_default_plugins/Image
+      Name: Left colour image
+      Topic:
+        Value: /zed/zed_node/rgb/color/rect/image
+        Reliability Policy: Reliable
+      Value: true
+    - Class: rviz_default_plugins/Image
+      Name: Detected target
+      Topic:
+        Value: /sucker/detection_image
+      Value: true
+  Global Options:
+    Background Color: 35; 35; 40
+    Fixed Frame: map
+  Tools:
+    - Class: rviz_default_plugins/Interact
+      Hide Inactive Objects: true
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 2.7
+      Focal Point: {X: 0.25, Y: 0.25, Z: 0.75}
+      Pitch: 0.35
+      Yaw: 3.8
+Window Geometry:
+  Width: 1400
+  Height: 900

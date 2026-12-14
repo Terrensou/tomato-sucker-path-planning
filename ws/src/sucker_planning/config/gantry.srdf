@@ -1,0 +1,2 @@
+<?xml version="1.0"?>
+<robot name="gantry"><group name="gantry"><chain base_link="map" tip_link="tool"/></group></robot>

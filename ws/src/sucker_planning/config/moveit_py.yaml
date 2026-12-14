@@ -1,0 +1,14 @@
+use_sim_time: false
+planning_scene_monitor_options:
+  name: planning_scene_monitor
+  robot_description: robot_description
+  wait_for_initial_state_timeout: 0.0
+planning_pipelines:
+  pipeline_names: [ompl]
+plan_request_params:
+  planning_pipeline: ompl
+  planner_id: RRTstarkConfigDefault
+  planning_attempts: 1
+  planning_time: 3.0
+  max_velocity_scaling_factor: 1.0
+  max_acceleration_scaling_factor: 1.0

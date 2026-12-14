@@ -1,0 +1,17 @@
+/data/
+/perception_model/
+*.svo
+*.svo2
+*.onnx
+*.engine
+*.pt
+/ws/build/
+/ws/install/
+/ws/log/
+__pycache__/
+.venv*
+/outputs/
+/ws/src/zed-ros2-wrapper/
+
+/report/
+/scripts/install_deps.sh

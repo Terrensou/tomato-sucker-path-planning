@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(sucker_planning)
+find_package(ament_cmake REQUIRED)
+install(PROGRAMS scripts/plan_to_sucker.py scripts/rrt_star.py DESTINATION lib/${PROJECT_NAME})
+install(PROGRAMS ../../../perception/detect_live.py DESTINATION lib/${PROJECT_NAME})
+install(FILES ../../../perception/node_detector.py DESTINATION lib/${PROJECT_NAME})
+install(DIRECTORY urdf config launch DESTINATION share/${PROJECT_NAME})
+ament_package()
